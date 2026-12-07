@@ -1,25 +1,21 @@
-# Job Digest – Sun 06 Dec 2026 (SGT)
+# Job Digest – Mon 07 Dec 2026 (SGT)
 
-**6 new matches** · Tier A: 3 · Tier B: 3 · Tier C: 0
-Fetched 357 postings (MyCareersFuture 257, JobStreet 0, LinkedIn 100); 107 duplicates, 193 excluded by must-haves, 0 below Tier C, 51 already sent earlier.
+**7 new matches** · Tier A: 0 · Tier B: 7 · Tier C: 0
+Fetched 395 postings (MyCareersFuture 285, JobStreet 0, LinkedIn 110); 120 duplicates, 211 excluded by must-haves, 0 below Tier C, 57 already sent earlier.
 
 Score = requirements met ÷ total. Tier A ≥ 80%, Tier B ≥ 60%, Tier C ≥ 40%.
 
 Open the same searches on the portal: [MyCareersFuture: sales development representative](https://www.mycareersfuture.gov.sg/search?search=sales+development+representative&sortBy=new_posting_date&page=0&salary=4000) · [MyCareersFuture: business development representative](https://www.mycareersfuture.gov.sg/search?search=business+development+representative&sortBy=new_posting_date&page=0&salary=4000) · [MyCareersFuture: sales development executive](https://www.mycareersfuture.gov.sg/search?search=sales+development+executive&sortBy=new_posting_date&page=0&salary=4000) · [MyCareersFuture: SDR](https://www.mycareersfuture.gov.sg/search?search=SDR&sortBy=new_posting_date&page=0&salary=4000) · [MyCareersFuture: BDR](https://www.mycareersfuture.gov.sg/search?search=BDR&sortBy=new_posting_date&page=0&salary=4000) · [MyCareersFuture: inside sales](https://www.mycareersfuture.gov.sg/search?search=inside+sales&sortBy=new_posting_date&page=0&salary=4000) · [MyCareersFuture: lead generation](https://www.mycareersfuture.gov.sg/search?search=lead+generation&sortBy=new_posting_date&page=0&salary=4000)
 
-## Tier A – strong match (3)
+## Tier B – good match (7)
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 11/12 (80%) | [Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/business-development-associate-starsearch-e4d622c9e7b5e2def7c0a48e07612c7a) | STARSEARCH | SGD 3,000-4,500/mo | fresh | MyCareersFuture | 06 Dec | Fintech / payments / SME / merchant domain |
-| 2 | 11/12 (80%) | [Inside Sales #10116](https://www.mycareersfuture.gov.sg/job/others/inside-sales-10116-anradus-d73bed06fa1c46a27899e1425e733c71) | ANRADUS PTE. LTD. | SGD 2,100-4,000/mo | fresh | MyCareersFuture | 05 Dec | Fintech / payments / SME / merchant domain |
-| 3 | 11/12 (80%) | [🚀 CAREER GROWTH 🛫TRAVEL OPPORTUNITIES 👀 Business Development Associate](https://www.mycareersfuture.gov.sg/job/sales/%F0%9F%9A%80-career-growth-%F0%9F%9B%ABtravel-opportunities-%F0%9F%91%80-business-development-associate-titan-collective-32c91e91fdf88bf2e20156d2713eea48) | TITAN COLLECTIVE | SGD 3,500-5,000/mo | fresh | MyCareersFuture | 05 Dec | Fintech / payments / SME / merchant domain |
-
-## Tier B – good match (3)
-
-| # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
-|---|---|---|---|---|---|---|---|---|
-| 4 | 10/12 (67%) | [Sales Development](https://www.mycareersfuture.gov.sg/job/events/sales-development-elevateh-org-8e8a1d5bfcba5cc7cfc84781c1bed5e6) | ELEVATEH ORG | SGD 2,800-4,000/mo | executive | MyCareersFuture | 06 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
-| 5 | 10/12 (67%) | [Sales Development Executive (Travel Opportunities)](https://www.mycareersfuture.gov.sg/job/marketing/sales-development-executive-elevateh-org-33813ccc0e5fc0037799f9fba7ef7be4) | ELEVATEH ORG | SGD 2,800-4,000/mo | executive | MyCareersFuture | 06 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
-| 6 | 9/12 (60%) | [Business Development Associate – Newbuilding Services](https://sg.linkedin.com/jobs/view/business-development-associate-%E2%80%93-newbuilding-services-at-wilhelmsen-ship-management-4437744321) | Wilhelmsen Ship Management | not stated | executive | LinkedIn | 05 Dec | Fintech / payments / SME / merchant domain, Base salary can reach SGD 4,000 / month, Commission / incentives on top of base |
+| 1 | 10/12 (67%) | [Business Development Representative (Vietnam market)](https://www.mycareersfuture.gov.sg/job/sales/business-development-representative-salesforcecom-singapore-4386c3d27497db579e54685b0e93edd8) | SALESFORCE.COM SINGAPORE PTE. LTD. | SGD 5,000-9,999/mo | junior executive | MyCareersFuture | 07 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 2 | 10/12 (67%) | [Business Development Representative, Indonesia market](https://www.mycareersfuture.gov.sg/job/sales/business-development-representative-indonesia-market-salesforcecom-singapore-80bb0396bbf3c28ede115d7d06f70ddb) | SALESFORCE.COM SINGAPORE PTE. LTD. | SGD 5,000-9,999/mo | junior executive | MyCareersFuture | 07 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 3 | 10/12 (67%) | [Business Development Representative, Malaysia Market](https://www.mycareersfuture.gov.sg/job/sales/business-development-representative-malaysia-market-salesforcecom-singapore-519498ae0276df74c588139b56103290) | SALESFORCE.COM SINGAPORE PTE. LTD. | SGD 5,000-9,999/mo | junior executive | MyCareersFuture | 07 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 4 | 10/12 (67%) | [Business Development Representative, Thailand Market](https://www.mycareersfuture.gov.sg/job/sales/business-development-representative-thailand-market-salesforcecom-singapore-0c41c605112f2dda011a9e97ebaf8512) | SALESFORCE.COM SINGAPORE PTE. LTD. | SGD 5,000-9,999/mo | junior executive | MyCareersFuture | 07 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 5 | 10/12 (67%) | [Marketing & Business Development Associate](https://www.mycareersfuture.gov.sg/job/events/marketing-business-development-associate-collective-talents-ecbde39c214ae49e9855d567f2c0930a) | COLLECTIVE TALENTS | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 07 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 6 | 10/12 (67%) | [⚡️Fast-Track Career Opportunity - Business Development Associate](https://www.mycareersfuture.gov.sg/job/advertising/%E2%9A%A1%EF%B8%8Ffast-track-career-opportunity-business-development-associate-v1n-ascend-marketing-01a4c13b226036cab6aa5a0922931447) | V1N ASCEND MARKETING | SGD 3,000-4,500/mo | fresh | MyCareersFuture | 07 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 7 | 9/12 (60%) | [Corporate Sales Development Representative](https://sg.linkedin.com/jobs/view/corporate-sales-development-representative-at-classpass-4498998574) | ClassPass | not stated | executive | LinkedIn | 07 Dec | Fintech / payments / SME / merchant domain, Base salary can reach SGD 4,000 / month, Commission / incentives on top of base |
 
