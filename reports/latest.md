@@ -1,7 +1,7 @@
-# Job Digest – Sat 12 Dec 2026 (SGT)
+# Job Digest – Sun 13 Dec 2026 (SGT)
 
-**7 new matches** · Tier A: 2 · Tier B: 5 · Tier C: 0
-Fetched 437 postings (MyCareersFuture 310, JobStreet 0, LinkedIn 127); 143 duplicates, 216 excluded by must-haves, 0 below Tier C, 71 already sent earlier.
+**6 new matches** · Tier A: 2 · Tier B: 4 · Tier C: 0
+Fetched 389 postings (MyCareersFuture 309, JobStreet 0, LinkedIn 80); 129 duplicates, 191 excluded by must-haves, 0 below Tier C, 63 already sent earlier.
 
 Score = requirements met ÷ total. Tier A ≥ 80%, Tier B ≥ 60%, Tier C ≥ 40%.
 
@@ -11,16 +11,15 @@ Open the same searches on the portal: [MyCareersFuture: sales development repres
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 11/12 (80%) | [Business Development Associate (B2B)](https://www.mycareersfuture.gov.sg/job/events/business-development-associate-one-north-marketing-11a2ebc45ba90bdbb4ba4495847af29b) | ONE NORTH MARKETING | SGD 3,500-5,000/mo | fresh | MyCareersFuture | 12 Dec | Fintech / payments / SME / merchant domain |
-| 2 | 11/12 (80%) | [Inside Sales #10116](https://www.mycareersfuture.gov.sg/job/others/inside-sales-10116-anradus-68ca4bde0b96c0527673db84fa6054d0) | ANRADUS PTE. LTD. | SGD 2,100-4,000/mo | fresh | MyCareersFuture | 12 Dec | Fintech / payments / SME / merchant domain |
+| 1 | 11/12 (80%) | [Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/business-development-associate-starsearch-929665d2462bf1b004f9741ce45fb83d) | STARSEARCH | SGD 3,000-4,500/mo | fresh | MyCareersFuture | 13 Dec | Fintech / payments / SME / merchant domain |
+| 2 | 11/12 (80%) | [Marketing & Business Development Associate](https://www.mycareersfuture.gov.sg/job/advertising/marketing-business-development-associate-fitness-badminton-ac6098c9ea4b72f477f33ff34ca50b4b) | FITNESS BADMINTON | SGD 3,800-4,500/mo | fresh | MyCareersFuture | 13 Dec | Fintech / payments / SME / merchant domain |
 
-## Tier B – good match (5)
+## Tier B – good match (4)
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 10/12 (73%) | [Outbound Sales Trainee/ Attractive commission/ career Progression/ Travel Opportunity](https://www.mycareersfuture.gov.sg/job/customer-service/outbound-sales-trainee-attractive-commission-career-progression-travel-opportunity-strive-marketing-group-a5527ae9741d96d4b61585f0e0c34f13) | STRIVE MARKETING GROUP | SGD 2,800-5,000/mo | Junior Executive | MyCareersFuture | 11 Dec | Fintech / payments / SME / merchant domain, Entry to senior executive level (not manager) |
-| 4 | 10/12 (67%) | [Business Development Associate (Sales) \| Weekly Pay \| Start ASAP](https://www.mycareersfuture.gov.sg/job/customer-service/business-development-associate-weekly-pay-start-asap-atrix-marketing-solutions-f700f6c217f312bde97e1d10a01c8b38) | ATRIX MARKETING SOLUTIONS | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 12 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
-| 5 | 10/12 (67%) | [Sales Development Executive (Travel Opportunities)](https://www.mycareersfuture.gov.sg/job/marketing/sales-development-executive-elevateh-org-4bbd961f8f8796f2b10b5a5ff1bdcc67) | ELEVATEH ORG | SGD 2,800-4,000/mo | executive | MyCareersFuture | 12 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
-| 6 | 9/12 (60%) | [Outbound Sales Executive/Senior Executive](https://sg.linkedin.com/jobs/view/outbound-sales-executive-senior-executive-at-big-corridor-sdn-bhd-4498703685) | Big Corridor Sdn Bhd | not stated | senior executive | LinkedIn | 11 Dec | Fintech / payments / SME / merchant domain, Base salary can reach SGD 4,000 / month, Commission / incentives on top of base |
-| 7 | 9/12 (60%) | [Sales Development Representative (SDR)](https://sg.linkedin.com/jobs/view/sales-development-representative-sdr-at-jsit-for-wst-wholesale-trade-by-singapore-business-federation-sbf-4499792347) | JSIT for WST (Wholesale Trade) by Singapore Business Federation (SBF) | not stated | executive | LinkedIn | 11 Dec | Fintech / payments / SME / merchant domain, Base salary can reach SGD 4,000 / month, Commission / incentives on top of base |
+| 3 | 10/12 (67%) | [Business Development Associate (Sales) \| Weekly Pay \| Start ASAP](https://www.mycareersfuture.gov.sg/job/customer-service/business-development-associate-weekly-pay-start-asap-atrix-marketing-solutions-186a67a3d5cc48a4196f92025d82b3a5) | ATRIX MARKETING SOLUTIONS | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 13 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 4 | 10/12 (67%) | [Outbound Sales / Office Hour / high income /Work life balance](https://www.mycareersfuture.gov.sg/job/customer-service/outbound-sales-office-hour-high-income-work-life-balance-strive-marketing-group-6e9438b8c4dafe8b570e39e650806e95) | STRIVE MARKETING GROUP | SGD 3,000-5,000/mo | junior executive | MyCareersFuture | 13 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 5 | 10/12 (67%) | [Sales Development Executive (Travel Opportunities)](https://www.mycareersfuture.gov.sg/job/marketing/sales-development-executive-elevateh-org-3e18c9ac06f2cc84622b47f43f2405a7) | ELEVATEH ORG | SGD 2,800-4,000/mo | executive | MyCareersFuture | 13 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 6 | 10/12 (67%) | [Business & Sales Development (Entry Level)](https://www.mycareersfuture.gov.sg/job/events/business-sales-development-elevateh-org-f4f01243de49df8d1856791949f42b14) | ELEVATEH ORG | SGD 3,000-5,000/mo | junior executive | MyCareersFuture | 12 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
 
