@@ -1,7 +1,7 @@
-# Job Digest – Sat 19 Dec 2026 (SGT)
+# Job Digest – Sun 20 Dec 2026 (SGT)
 
-**2 new matches** · Tier A: 1 · Tier B: 1 · Tier C: 0
-Fetched 450 postings (MyCareersFuture 320, JobStreet 0, LinkedIn 130); 164 duplicates, 217 excluded by must-haves, 0 below Tier C, 67 already sent earlier.
+**4 new matches** · Tier A: 1 · Tier B: 3 · Tier C: 0
+Fetched 454 postings (MyCareersFuture 315, JobStreet 0, LinkedIn 139); 165 duplicates, 219 excluded by must-haves, 0 below Tier C, 66 already sent earlier.
 
 Score = requirements met ÷ total. Tier A ≥ 80%, Tier B ≥ 60%, Tier C ≥ 40%.
 
@@ -11,11 +11,13 @@ Open the same searches on the portal: [MyCareersFuture: sales development repres
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 11/12 (80%) | [Inside Sales Executive (Agrochemical, Regional Role) - LCYL](https://www.mycareersfuture.gov.sg/job/sales/inside-sales-executive-lcyl-supreme-hr-advisory-4b34e3aa8231816db01bfd2b76072545) | THE SUPREME HR ADVISORY PTE. LTD. | SGD 3,000-4,500/mo | executive | MyCareersFuture | 18 Dec | Fintech / payments / SME / merchant domain |
+| 1 | 11/12 (80%) | [Inside Sales #10116](https://www.mycareersfuture.gov.sg/job/others/inside-sales-10116-anradus-feea263838a2bb2c67419fb1cb9134e2) | ANRADUS PTE. LTD. | SGD 2,100-4,000/mo | fresh | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain |
 
-## Tier B – good match (1)
+## Tier B – good match (3)
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 2 | 10/12 (67%) | [Marketing & Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/marketing-business-development-associate-altius-org-8d4180772ed4f93816b405384550a6cc) | ALTIUS ORG | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 19 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 2 | 10/12 (67%) | [Business & Sales Development (Entry Level)](https://www.mycareersfuture.gov.sg/job/events/business-sales-development-elevateh-org-ba5184ed2ea6b2abab0de8107ba51cf2) | ELEVATEH ORG | SGD 3,000-5,000/mo | junior executive | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 3 | 10/12 (67%) | [Marketing & Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/marketing-business-development-associate-altius-org-6bd7de385cdfd6e72c4a5f0bf9488429) | ALTIUS ORG | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 4 | 10/12 (67%) | [Sales Development Executive (Travel Opportunities)](https://www.mycareersfuture.gov.sg/job/marketing/sales-development-executive-elevateh-org-a1eabc0c09b21563f7f2434628faaff4) | ELEVATEH ORG | SGD 2,800-4,000/mo | executive | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
 
