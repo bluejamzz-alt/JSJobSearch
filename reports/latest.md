@@ -1,7 +1,7 @@
-# Job Digest – Mon 21 Dec 2026 (SGT)
+# Job Digest – Tue 22 Dec 2026 (SGT)
 
-**7 new matches** · Tier A: 2 · Tier B: 5 · Tier C: 0
-Fetched 438 postings (MyCareersFuture 329, JobStreet 0, LinkedIn 109); 144 duplicates, 225 excluded by must-haves, 0 below Tier C, 62 already sent earlier.
+**8 new matches** · Tier A: 2 · Tier B: 6 · Tier C: 0
+Fetched 431 postings (MyCareersFuture 302, JobStreet 0, LinkedIn 129); 160 duplicates, 214 excluded by must-haves, 0 below Tier C, 49 already sent earlier.
 
 Score = requirements met ÷ total. Tier A ≥ 80%, Tier B ≥ 60%, Tier C ≥ 40%.
 
@@ -11,16 +11,17 @@ Open the same searches on the portal: [MyCareersFuture: sales development repres
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 11/12 (80%) | [Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/business-development-associate-starsearch-4804a825caa3802002bb6d282848f827) | STARSEARCH | SGD 3,000-4,500/mo | fresh | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain |
-| 2 | 11/12 (80%) | [Events Sales Development (Travel Opportunities)](https://www.mycareersfuture.gov.sg/job/events/events-sales-development-elevateh-org-33112131a604258db416a01b69b7c32d) | ELEVATEH ORG | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain |
+| 1 | 11/12 (80%) | [Sales Development Executive](https://www.mycareersfuture.gov.sg/job/marketing/sales-development-executive-elevateh-org-3197b933d9b76c92291deab687b8de12) | ELEVATEH ORG | SGD 2,000-4,500/mo | executive | MyCareersFuture | 22 Dec | Fintech / payments / SME / merchant domain |
+| 2 | 11/12 (80%) | [Inside Sales Executive (Agrochemical, Regional Role) - LCYL](https://www.mycareersfuture.gov.sg/job/sales/inside-sales-executive-lcyl-supreme-hr-advisory-40bb6ec4c07b9faadbc7fb70c7eec207) | THE SUPREME HR ADVISORY PTE. LTD. | SGD 3,000-4,500/mo | executive | MyCareersFuture | 21 Dec | Fintech / payments / SME / merchant domain |
 
-## Tier B – good match (5)
+## Tier B – good match (6)
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 10/12 (67%) | [Business Development Associate (Sales) \| Weekly Pay \| Start ASAP](https://www.mycareersfuture.gov.sg/job/customer-service/business-development-associate-weekly-pay-start-asap-atrix-marketing-solutions-e239ad8793798568482f3382714c1cf0) | ATRIX MARKETING SOLUTIONS | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 21 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
-| 4 | 10/12 (67%) | [Marketing & Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/marketing-business-development-associate-altius-org-74249fbce3b64d1ab63420d6b01e9737) | ALTIUS ORG | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 21 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
-| 5 | 10/12 (67%) | [Business & Sales Development (Entry Level)](https://www.mycareersfuture.gov.sg/job/events/business-sales-development-elevateh-org-72c7d9c4de3d7deb17e9fb7c29796235) | ELEVATEH ORG | SGD 3,000-5,000/mo | junior executive | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
-| 6 | 10/12 (67%) | [Business Development Associate – Training Provided](https://www.mycareersfuture.gov.sg/job/sales/business-development-associate-%E2%80%93-training-provided-maximus-organisation-sg-031673706e2dc6147b53c4993e6118ec) | MAXIMUS ORGANISATION SG PTE. LTD. | SGD 3,200-4,800/mo | fresh | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
-| 7 | 10/12 (67%) | [Sales Development Executive (Travel Opportunities)](https://www.mycareersfuture.gov.sg/job/marketing/sales-development-executive-elevateh-org-bf02fb25bb54b53078b2dd2a56cad31d) | ELEVATEH ORG | SGD 2,800-4,000/mo | executive | MyCareersFuture | 20 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 3 | 10/12 (67%) | [Business Development Associate (Sales) \| Weekly Pay \| Start ASAP](https://www.mycareersfuture.gov.sg/job/customer-service/business-development-associate-weekly-pay-start-asap-atrix-marketing-solutions-1dd5c8ec55867b87f4fd08f29b8febe9) | ATRIX MARKETING SOLUTIONS | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 22 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 4 | 10/12 (67%) | [Inside Sales Executive (Automotive Parts, Up to $4,500)](https://www.mycareersfuture.gov.sg/job/sales/inside-sales-executive-recruit-expert-886ed0379b97691823d98a57e04cb7a1) | RECRUIT EXPERT PTE. LTD. | SGD 3,500-4,500/mo | executive | MyCareersFuture | 22 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 5 | 10/12 (67%) | [Marketing & Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/marketing-business-development-associate-altius-org-09ef562eefdd8e13944b492223b7091c) | ALTIUS ORG | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 22 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 6 | 10/12 (67%) | [Sales Development Executive](https://www.mycareersfuture.gov.sg/job/customer-service/sales-development-executive-innovation-organization-c3ac734618e8035150a44f25208066d4) | INNOVATION ORGANIZATION PTE. LTD. | SGD 3,000-6,000/mo | executive | MyCareersFuture | 22 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 7 | 10/12 (67%) | [Sales Development Executive (Travel Opportunities)](https://www.mycareersfuture.gov.sg/job/sales/sales-development-executive-elevateh-org-c8b6cdcb278547e3d92babf78c0d6dea) | ELEVATEH ORG | SGD 3,500-4,500/mo | executive | MyCareersFuture | 22 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 8 | 10/12 (67%) | [Sales Development Executive](https://www.mycareersfuture.gov.sg/job/events/sales-development-executive-avaron-b83c2de13338ef9704b3b837523bed8c) | AVARON PTE. LTD. | SGD 3,000-4,000/mo | executive | MyCareersFuture | 21 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
 
