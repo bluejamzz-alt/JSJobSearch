@@ -1,7 +1,7 @@
-# Job Digest – Sun 27 Dec 2026 (SGT)
+# Job Digest – Mon 28 Dec 2026 (SGT)
 
-**3 new matches** · Tier A: 2 · Tier B: 1 · Tier C: 0
-Fetched 386 postings (MyCareersFuture 246, JobStreet 0, LinkedIn 140); 138 duplicates, 187 excluded by must-haves, 0 below Tier C, 58 already sent earlier.
+**6 new matches** · Tier A: 2 · Tier B: 4 · Tier C: 0
+Fetched 369 postings (MyCareersFuture 239, JobStreet 0, LinkedIn 130); 130 duplicates, 171 excluded by must-haves, 0 below Tier C, 62 already sent earlier.
 
 Score = requirements met ÷ total. Tier A ≥ 80%, Tier B ≥ 60%, Tier C ≥ 40%.
 
@@ -11,12 +11,15 @@ Open the same searches on the portal: [MyCareersFuture: sales development repres
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 11/12 (80%) | [Business Development Representative [ Career Growth • Travel Opportunity • Attractive Income]](https://www.mycareersfuture.gov.sg/job/customer-service/business-development-representative-career-growth-%E2%80%A2-travel-opportunity-%E2%80%A2-attractive-income-strive-marketing-group-dc81b805a352a7ca1be8b625b2953879) | STRIVE MARKETING GROUP | SGD 2,800-4,500/mo | fresh | MyCareersFuture | 27 Dec | Fintech / payments / SME / merchant domain |
-| 2 | 11/12 (80%) | [Inside Sales #10116](https://www.mycareersfuture.gov.sg/job/others/inside-sales-10116-anradus-3e3d40a6ebc87222f7f5724af7b9f805) | ANRADUS PTE. LTD. | SGD 2,100-4,000/mo | fresh | MyCareersFuture | 27 Dec | Fintech / payments / SME / merchant domain |
+| 1 | 11/12 (80%) | [Junior Business Development Associate (Tech Sales & Recruitment)](https://www.mycareersfuture.gov.sg/job/consulting/junior-business-development-associate-sky-f-273c1117e945da158976283ac194f368) | SKY & F PTE. LTD. | SGD 2,200-4,200/mo | junior executive | MyCareersFuture | 28 Dec | Fintech / payments / SME / merchant domain |
+| 2 | 10/12 (80%) | [Sales Development Specialist](https://sg.linkedin.com/jobs/view/sales-development-specialist-at-acloud-4504438337) | aCloud | not stated | junior executive | LinkedIn | 22 Dec | Base salary can reach SGD 4,000 / month, Commission / incentives on top of base |
 
-## Tier B – good match (1)
+## Tier B – good match (4)
 
 | # | Score | Title | Company | Salary | Level | Source | Posted | Gaps |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 10/12 (67%) | [Marketing & Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/marketing-business-development-associate-altius-org-0cb7c8cdcebae4ee0c8a07207f9b2a0b) | ALTIUS ORG | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 27 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 3 | 10/12 (67%) | [Business & Sales Development (Entry Level)](https://www.mycareersfuture.gov.sg/job/events/business-sales-development-elevateh-org-4693210520ba3eaf993cebb636adeaed) | ELEVATEH ORG | SGD 3,000-5,000/mo | junior executive | MyCareersFuture | 28 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 4 | 10/12 (67%) | [Marketing & Business Development Associate](https://www.mycareersfuture.gov.sg/job/customer-service/marketing-business-development-associate-altius-org-e56d05b19a72c06315dcb2c1ff37a8c1) | ALTIUS ORG | SGD 3,000-5,000/mo | fresh | MyCareersFuture | 28 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 5 | 10/12 (67%) | [Sales Development Consultant](https://www.mycareersfuture.gov.sg/job/marketing/sales-development-consultant-elevateh-org-58e090176944acd8e228b5872bddd3c1) | ELEVATEH ORG | SGD 3,000-4,500/mo | fresh | MyCareersFuture | 27 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
+| 6 | 10/12 (67%) | [💸 Business Development Associate – Ready to Level Up? 📈](https://www.mycareersfuture.gov.sg/job/events/%F0%9F%92%B8-business-development-associate-%E2%80%93-ready-level-up-%F0%9F%93%88-strike-talents-c091c68aed1ecdedc14761ccfd9a7082) | STRIKE TALENTS PTE. LTD. | SGD 3,200-4,000/mo | fresh | MyCareersFuture | 27 Dec | Fintech / payments / SME / merchant domain, Commission / incentives on top of base |
 
